@@ -12,3 +12,5 @@ Welcome to the SenBee wiki!
 * Link to FRONT-END
 * Link to BACK-END
 * Link to DIAGRAMS
+
+#### Codebase Documentation
