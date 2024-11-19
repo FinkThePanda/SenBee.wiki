@@ -11,3 +11,4 @@ Welcome to the SenBee wiki!
 * Link to TEST SUITE
 * Link to FRONT-END
 * Link to BACK-END
+* Link to DIAGRAMS
