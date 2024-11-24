@@ -4,8 +4,8 @@ In the following wiki documentation for the SenBee Company Manager Application w
 Welcome to the SenBee wiki!
 
 ## Table of Contents
-- [Installation and Usage](RunningApplication.md)
-- [Flow](Flow.md)
-- [Code Documentation](ApplicationDocumentation.md)
-- [Technical Specifications](TechnicalSpecification.md)
-- [Code test Specification](SenBeeCodeTest.md)
+- [Installation and Usage](https://github.com/FinkThePanda/SenBee/wiki/RunningApplication)
+- [Flow](https://github.com/FinkThePanda/SenBee/wiki/Flow)
+- [Code Documentation](https://github.com/FinkThePanda/SenBee/wiki/ApplicationDocumentation)
+- [Technical Specifications](https://github.com/FinkThePanda/SenBee/wiki/TechnicalSpecification)
+- [Code test Specification](https://github.com/FinkThePanda/SenBee/wiki/SenBeeCodeTest)
