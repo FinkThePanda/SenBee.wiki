@@ -5,7 +5,6 @@
 ### Frontend
 
 ```
-Copy
 Browser Support:
 - Chrome (latest 2 versions)
 - Firefox (latest 2 versions)
@@ -21,7 +20,6 @@ JavaScript Requirements:
 ### Backend
 
 ```
-Copy
 Server Requirements:
 - PHP 8.0+
 - SQLite3 or MySQL 5.7+
@@ -40,7 +38,6 @@ API Requirements:
 ### Response Times
 
 ```
-Copy
 Target Response Times:
 - Page Load: < 2s
 - Search Response: < 200ms
@@ -51,7 +48,6 @@ Target Response Times:
 ### Caching Strategy
 
 ```
-Copy
 Client-side:
 - Company data caching
 - Search results caching
@@ -65,7 +61,6 @@ Server-side:
 ### Error Handling
 
 ```
-Copy
 Frontend:
 - Input validation
 - Network error handling
