@@ -4,7 +4,6 @@ In the following wiki documentation for the SenBee Company Manager Application w
 Welcome to the SenBee wiki!
 
 ## Table of Contents
-- [Introduction](Home)
 - [Installation](Installation)
 - [Usage](Usage)
 - [API Documentation](API-Documentation)
