@@ -5,7 +5,7 @@ Welcome to the SenBee wiki!
 
 ## Table of Contents
 - [Installation and Usage](https://github.com/FinkThePanda/SenBee/wiki/RunningApplication)
-- [Flow](https://github.com/FinkThePanda/SenBee/wiki/Flow)
+- [Diagrams](https://github.com/FinkThePanda/SenBee/wiki/Diagram)
 - [Code Documentation](https://github.com/FinkThePanda/SenBee/wiki/ApplicationDocumentation)
 - [Technical Specifications](https://github.com/FinkThePanda/SenBee/wiki/TechnicalSpecification)
 - [Code test Specification](https://github.com/FinkThePanda/SenBee/wiki/SenBeeCodeTest)
